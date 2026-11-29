@@ -192,7 +192,7 @@ This list tries to cover vast topics in math. opt. i.e. discrete and combinatori
 ### Operations Research
 
 * *Julia Programming for Operations Research* by Changhyun Kwon - [PDF](https://juliabook.chkwon.net/book) - [code](https://github.com/chkwon/jpor_codes) ⭐ 203 | 🐛 1 | 🌐 Julia | 📅 2021-03-10
-* *Mathematical Programming and Operations Research: Modeling, Algorithms, and Complexity. Examples in Python and Julia*. Edited by Robert Hildebrand - [PDF](https://github.com/open-optimization/open-optimization-or-book/blob/master/MathematicalProgrammingandOperationsResearch.pdf) ⭐ 46 | 🐛 1 | 🌐 HTML | 📅 2026-09-14
+* *Mathematical Programming and Operations Research: Modeling, Algorithms, and Complexity. Examples in Python and Julia*. Edited by Robert Hildebrand - [PDF](https://github.com/open-optimization/open-optimization-or-book/blob/master/MathematicalProgrammingandOperationsResearch.pdf) ⭐ 47 | 🐛 1 | 🌐 HTML | 📅 2026-09-14
 * *Operations Research An Introduction* by Hamdy A. Taha - [Pearson](https://www.pearson.com/en-us/subject-catalog/p/operations-research-an-introduction/P200000003221)
 * *Introduction to Operations Research* by Frederick Hillier and Gerald Lieberman - [McGraw Hill](https://www.mheducation.com/highered/product/introduction-operations-research-hillier-lieberman/M9781259872990.html)
 * *A First Course in Linear Optimization* by Jon Lee - [PDF](https://www.solvermax.com/downloads/lee-linearoptimization4.pdf)
@@ -277,7 +277,7 @@ Check out [**More of Prof. Bertsekas's Books**](https://www.mit.edu/~dimitrib/bo
 
 ### Tools and Libraries
 
-* [**Google OR-Tools**](https://developers.google.com/optimization/) | [examples](https://developers.google.com/optimization/examples) | [repository](https://github.com/google/or-tools) ⭐ 14,468 | 🐛 153 | 🌐 C++ | 📅 2026-11-27
+* [**Google OR-Tools**](https://developers.google.com/optimization/) | [examples](https://developers.google.com/optimization/examples) | [repository](https://github.com/google/or-tools) ⭐ 14,472 | 🐛 157 | 🌐 C++ | 📅 2026-11-27
 * [**PyOptInterface**](https://github.com/metab0t/PyOptInterface) ⭐ 320 | 🐛 12 | 🌐 C++ | 📅 2026-10-14 - Efficient modeling interface for mathematical optimization in **Python**.
 * [**or-tools-wasm**](https://github.com/Axelwickm/or-tools-wasm) ⭐ 80 | 🐛 0 | 🌐 C++ | 📅 2026-11-22 - Multithreaded Typescript/Wasm build of Google OR-Tools.
 * [**topopt**](https://github.com/cmccomb/topopt-rs) ⭐ 15 | 🐛 1 | 🌐 Rust | 📅 2026-09-20 - Topology optimization in pure **Rust**, based on Sigmund's 99-line MATLAB implementation.
@@ -316,9 +316,9 @@ Check out [**More of Prof. Bertsekas's Books**](https://www.mit.edu/~dimitrib/bo
 
 ### Code Repositories
 
-* [cvxpy](https://github.com/cvxpy/cvxpy) ⭐ 6,404 | 🐛 169 | 🌐 C++ | 📅 2026-11-28:\
+* [cvxpy](https://github.com/cvxpy/cvxpy) ⭐ 6,412 | 🐛 163 | 🌐 C++ | 📅 2026-11-29:\
   A Python-embedded modeling language for convex optimization problems.
-* [BOTorch](https://github.com/pytorch/botorch) ⭐ 3,659 | 🐛 269 | 🌐 Jupyter Notebook | 📅 2026-11-25:\
+* [BOTorch](https://github.com/pytorch/botorch) ⭐ 3,660 | 🐛 272 | 🌐 Jupyter Notebook | 📅 2026-11-25:\
   Bayesian optimization in PyTorch
 * [EvoTorch](https://github.com/nnaisense/evotorch) ⭐ 1,154 | 🐛 21 | 🌐 Python | 📅 2026-11-23:\
   Advanced evolutionary computation library built directly on top of PyTorch, created at NNAISENSE.
@@ -334,7 +334,7 @@ Check out [**More of Prof. Bertsekas's Books**](https://www.mit.edu/~dimitrib/bo
   Framework for solving discrete optimization problems using a combination of Mixed-Integer Linear Programming (MIP) and Machine Learning (ML)
 * [Introduction to Linear Programming with Python](https://github.com/benalexkeen/Introduction-to-linear-programming) ⭐ 182 | 🐛 2 | 🌐 Jupyter Notebook | 📅 2020-07-15:\
   Introduction to Linear Programming with Python
-* [qqa](https://github.com/Yuma-Ichikawa/QQA4CO) ⭐ 23 | 🐛 9 | 🌐 Python | 📅 2026-10-11:\
+* [qqa](https://github.com/Yuma-Ichikawa/QQA4CO) ⭐ 23 | 🐛 9 | 🌐 Python | 📅 2026-11-29:\
   GPU-parallel **Quasi-Quantum Annealing** toolkit for QUBO and Ising combinatorial optimisation in PyTorch, with PI-GNN / CPRA neural backends, a Simulated Annealing baseline, a 17-class problem catalogue and a Streamlit dashboard. Released on PyPI as `qqa`.
 * [Open Optimization](https://github.com/open-optimization):\
   a platform for sharing and collaborating on open educational resources for optimization related courses.
@@ -361,4 +361,4 @@ Thank you for your contributions to making this repository a valuable resource f
 
 ***
 
-> _Enhansomed by [enhansome](https://github.com/enhansome) on 2026-11-28._
+> _Enhansomed by [enhansome](https://github.com/enhansome) on 2026-11-29._
